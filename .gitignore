@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Large files (downloaded automatically)
+*.pt
+*.mp4
+
+# Word lock files
+~$*.docx
